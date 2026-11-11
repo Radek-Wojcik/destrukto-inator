@@ -4,7 +4,7 @@ Remote-controlled 451 g horizontal-spinner combat robot for the 454 g Antweight 
 
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![Firmware](https://img.shields.io/badge/firmware-Arduino%20C%2B%2B-informational) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational)
 
-<img src="docs/assets/hero.jpg" alt="Destrukto-Inator V1 and V2 horizontal-spinner combat robots with their blades on a desk" width="800">
+<img src="docs/assets/render-iso.jpg" alt="Fusion 360 render of the Destrukto-Inator V2 with carbon-fiber plates, wheels and blade" width="700">
 
 ## Key features
 
@@ -19,7 +19,7 @@ Remote-controlled 451 g horizontal-spinner combat robot for the 454 g Antweight 
 
 <table>
 <tr>
-<td><img src="docs/assets/render-iso.jpg" alt="Fusion 360 render of the Destrukto-Inator V2 with its open shell, wheels and blade" width="400"></td>
+<td><img src="docs/assets/hero.jpg" alt="Destrukto-Inator V1 and V2 horizontal-spinner combat robots with their blades on a desk" width="400"></td>
 <td><img src="docs/assets/internals.jpg" alt="Internals of the robot: PCB, motors, battery and weapon motor" width="400"></td>
 </tr>
 <tr>
