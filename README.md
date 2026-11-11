@@ -88,6 +88,7 @@ The robot went through three test groups: mechanical (structure under impact), d
 
 ```
 destrukto-inator/
+├── cad/              # STEP models: robot v2 and the horizontal spinner v1
 ├── firmware/
 │   ├── v2-elrs/      # ESP32 + ExpressLRS firmware
 │   └── v1-ps3/       # first version, PS3 Bluetooth controller
@@ -99,7 +100,7 @@ destrukto-inator/
     └── drawings/     # dimensioned drawings (carbon plates, blade)
 ```
 
-[DO POTWIERDZENIA: gdzie leżą modele CAD robota (.f3z/STEP)? Nie ma ich w folderze „Projekty moje”; bez nich katalog `cad/` nie powstanie.]
+The CAD models (Fusion 360, exported as STEP) are in [`cad/`](cad/).
 
 ## Lessons learned
 
