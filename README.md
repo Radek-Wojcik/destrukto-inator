@@ -2,7 +2,7 @@
 
 Remote-controlled 451 g horizontal-spinner combat robot for the 454 g Antweight class, with a custom ESP32 control board and ExpressLRS radio link.
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![Firmware](https://img.shields.io/badge/firmware-Arduino%20C%2B%2B-informational) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![Firmware](https://img.shields.io/badge/firmware-Arduino%20C%2B%2B-informational) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational)
 
 <img src="docs/assets/hero.jpg" alt="Destrukto-Inator V1 and V2 horizontal-spinner combat robots with their blades on a desk" width="800">
 
@@ -118,7 +118,7 @@ Designed and built both robot versions: mechanics and CAD, the PCB, the firmware
 
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE).
+Copyright (c) 2026 Radosław Wójcik. All rights reserved. No use, copying, modification or distribution without the author's written permission. See [LICENSE](LICENSE).
 
 ## Author
 
